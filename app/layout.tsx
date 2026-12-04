@@ -14,6 +14,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://auntie-pdf.vercel.app'),
   title: 'Auntie PDF - Your Sassy PDF Guru',
   description:
     'Your all-knowing guide that unpacks every PDF into clear, actionable insights',

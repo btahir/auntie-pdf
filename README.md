@@ -4,6 +4,10 @@
 
 Your all-knowing guide that unpacks every PDF into clear, actionable insights.
 
+## Demo
+
+Try it out at: [Auntie PDF](https://auntie-pdf.vercel.app/)
+
 ## About
 
 Auntie PDF is a web application that helps users extract information and insights from PDF documents. With a sassy, helpful personality, Auntie PDF makes understanding complex documents easier and more engaging.
